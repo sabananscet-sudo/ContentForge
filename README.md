@@ -69,3 +69,10 @@ If an API key is accidentally exposed, revoke it immediately and create a new on
 ## Learning Outcome
 
 This project helped me learn how to make an LLM API call from Python, securely manage API keys using environment variables, accept user input, generate AI content, and handle common API errors.
+## Internship
+
+This project was built during the remote [generative AI internship](https://www.skill-me-intern.in/internships/generative-ai?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
+
+[![SkillMe generative AI internship](https://img.shields.io/static/v1?label=SkillMe&message=generative%20AI%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=3653)
+
+Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=3653
