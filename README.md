@@ -1,78 +1,110 @@
-# ContentForge - AI Caption Generator
+# ContentForge – Prompt-Powered Content Generator
 
-ContentForge is a beginner-friendly Python CLI application that uses the Google Gemini API to generate short social media captions from a topic entered by the user.
+ContentForge is a Gemini-powered content generation tool that creates different types of content using reusable prompt templates.
 
-## Features
+## 🚀 Week 2 Features
 
-- Uses the Google Gemini API
-- Generates 3 caption options
-- Fun, professional, and casual tones
-- Secure API key handling using `.env`
-- Handles empty topics
-- Handles API errors
-- Supports a `quit` command
+- 📝 Social media caption generation
+- 🐦 Tweet generation
+- 📰 Structured blog outline generation
+- 🎯 Reusable prompt templates
+- 🧠 System prompt for consistent content generation
+- ✨ Few-shot examples for improved tweet formatting
+- 📚 Content history tracking
+- 💾 JSON-based history persistence
+- 🔄 Regenerate previous requests with modified instructions
+- 🔐 Secure API key management using `.env`
+- ⚠️ Error handling for API and input issues
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - Python
 - Google Gemini API
-- Google GenAI Python SDK
-- python-dotenv
-## Setup
+- `python-dotenv`
+- JSON
+- Object-Oriented Programming
 
-### 1. Install the required packages
+## 📂 Project Structure
+
+```text
+ContentForge/
+│
+├── .env
+├── .gitignore
+├── generate_caption.py
+├── prompts.py
+├── history.json
+└── README.md
+```
+
+> `history.json` and `.env` are excluded from GitHub using `.gitignore`.
+
+## ▶️ How to Run
+
+### 1. Install dependencies
 
 ```bash
 pip install google-genai python-dotenv
-### 2. Create a `.env` file
+```
 
-Create a file named `.env` in the project folder and add your Gemini API key:
+### 2. Configure the API key
 
-```env
+Create a `.env` file in the project folder:
+
+```text
 GEMINI_API_KEY=your_api_key_here
-### 3. Run the application
+```
 
-Open the VS Code terminal and run:
+### 3. Run ContentForge
 
 ```bash
 python generate_caption.py
-## Example
+```
+
+## 📋 Available Options
 
 ```text
-✨ ContentForge - AI Caption Generator
-Generate short social media captions using Gemini.
-Type 'quit' to exit.
+1) Caption
+2) Tweet
+3) Blog outline
+4) View history
+5) Regenerate last request
+6) Quit
+```
 
-Enter a topic: College Hackathon
+## 🧠 Prompt Engineering
 
-✨ Generated Captions:
+Week 2 focuses on designing reusable prompts rather than simply calling an API.
 
-Caption 1:
-🚀 Turning ideas into impact! Let's build, innovate, and create!
+ContentForge uses:
 
-Caption 2:
-💡 Great ideas become meaningful solutions when creativity meets technology.
+- A consistent system prompt
+- Parameterized prompt templates
+- Few-shot examples for tweets
+- Structured formatting instructions
+- Modified prompts for regeneration
 
-Caption 3:
-🔥 Code, creativity, teamwork, and good vibes — that's hackathon life!
+## 📚 Content History
 
-Enter a topic: quit
+Each generated piece stores:
 
-👋 Goodbye! Thanks for using ContentForge.
-## Security
+- Content type
+- Topic
+- Generated output
+- Timestamp
 
-The Gemini API key is stored in a `.env` file and is excluded from Git using `.gitignore`.
+The history is saved to `history.json` and loaded again when the application starts, allowing previous generations to persist across sessions.
 
-Never commit or share the `.env` file.
+## 🎯 Learning Outcomes
 
-If an API key is accidentally exposed, revoke it immediately and create a new one.
-## Learning Outcome
+Through this project, I practiced:
 
-This project helped me learn how to make an LLM API call from Python, securely manage API keys using environment variables, accept user input, generate AI content, and handle common API errors.
-## Internship
-
-This project was built during the remote [generative AI internship](https://www.skill-me-intern.in/internships/generative-ai?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
-
-[![SkillMe generative AI internship](https://img.shields.io/static/v1?label=SkillMe&message=generative%20AI%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=3653)
-
-Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=3653
+- Designing reusable prompt templates
+- Writing system prompts
+- Using few-shot prompting
+- Structuring model outputs
+- Managing generated content history
+- Persisting application data using JSON
+- Improving generated results through prompt modification
+- Secure API key management
+- Building a practical Generative AI application
